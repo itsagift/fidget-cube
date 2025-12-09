@@ -1,0 +1,25 @@
+<xml xmlns="https://developers.google.com/blockly/xml"><variables></variables><block type="pxt-on-start" id="LM-A}A2~eP8n06t@JCdN" x="0" y="0"></block><block type="device_forever" id="YNN`38@n,Dy9CL%E/VN-" x="205" y="0"></block><block type="device_button_event" id="Q;?aqoh((#@Dx:+OHi[=" x="575" y="106"><field name="NAME">Button.B</field><statement name="HANDLER"><block type="music_playable_play" id=":=[jYa3F7of?Iv.*{9-L"><field name="playbackMode">music.PlaybackMode.InBackground</field><value name="toPlay"><shadow type="music_tone_playable" id="Qu1m,O!zK7$?P!zFR+Hz"><value name="note"><shadow type="device_note" id="US^{{=6*nUI47ep6d7JR"><field name="name">294</field></shadow></value><value name="duration"><shadow type="device_beat" id="P6gdr.#dvYndRmTo/?qR"><field name="fraction">BeatFraction.Half</field></shadow></value></shadow></value><next><block type="basic_show_icon" id="wlMpSbTO0DIRu$je1rBO"><field name="i">IconNames.Giraffe</field><next><block type="device_show_leds" id="!Exd~[5`bM{3SrEFmS}N"><field name="LEDS">`
+        # # . . . 
+        . # # # . 
+        . # . # . 
+        . # # # . 
+        . # . # .
+        `</field></block></next></block></next></block></statement></block><block type="device_button_event" id="6|qxs}u_XGr)B|XN7FC:" x="17" y="151"><field name="NAME">Button.A</field><statement name="HANDLER"><block type="music_playable_play" id="vn_v3W3(mwLWU3$]_2Uf"><field name="playbackMode">music.PlaybackMode.InBackground</field><value name="toPlay"><shadow type="music_tone_playable" id="T)UtWBji`3DOYlBo^,B*"><value name="note"><shadow type="device_note" id="n.ndprXf,,Fw}@sTauq="><field name="name">262</field></shadow></value><value name="duration"><shadow type="device_beat" id="R*wuDxn}VM0U]@pp8fOU"><field name="fraction">BeatFraction.Half</field></shadow></value></shadow></value><next><block type="device_show_leds" id="b(C.rdFmKrQR)Eot-{GB"><field name="LEDS">`
+        . . . . . 
+        . # # # . 
+        . # . # . 
+        . # # # . 
+        . . . . .
+        `</field><next><block type="device_show_leds" id="+Gh}CV4:VghM9MB+{A~/"><field name="LEDS">`
+        # . . . # 
+        . # # # . 
+        . # . # . 
+        . # # # . 
+        # . . . #
+        `</field><next><block type="device_show_leds" id="QmsCtL-I+ic1{:Fo2U~/"><field name="LEDS">`
+        . . . . . 
+        . # # # . 
+        . # . # . 
+        . # # # . 
+        . . . . .
+        `</field></block></next></block></next></block></next></block></statement></block><block type="device_gesture_event" id="lV`gXAk{xLP9y$ji%GQt" x="266" y="331"><field name="NAME">Gesture.Shake</field><statement name="HANDLER"><block type="basic_show_icon" id="Pb[M}Sd][7,lO?sg:uDl"><field name="i">IconNames.LeftTriangle</field><next><block type="music_playable_play" id="O|`U[*VN^xn|^!uZAPTw"><field name="playbackMode">music.PlaybackMode.UntilDone</field><value name="toPlay"><shadow type="music_tone_playable" id="h_(ZSPLu+hoRsH,4IGex"><value name="note"><shadow type="device_note" id="#AGcy-3(EAdovvpfF#iX"><field name="name">196</field></shadow></value><value name="duration"><shadow type="device_beat" id="c}?IMuoh[r90Xf_n9}6d"><field name="fraction">BeatFraction.Whole</field></shadow></value></shadow></value></block></next></block></statement></block><block type="device_button_event" id="wB5~7?EixX3oZq4lxpY|" x="291" y="593"><field name="NAME">Button.AB</field><statement name="HANDLER"><block type="basic_show_icon" id="U~].H4*$cG{CW]Or/!aY"><field name="i">IconNames.TShirt</field><next><block type="music_playable_play" id="csjEDhn#hGS-U56r#tf#"><field name="playbackMode">music.PlaybackMode.InBackground</field><value name="toPlay"><shadow type="music_tone_playable" id="w@PFHWY/@9h!2t6rAmUe"><value name="note"><shadow type="device_note" id="-wZ/a:rWD%o=cW;^1)qg"><field name="name">330</field></shadow></value><value name="duration"><shadow type="device_beat" id="{cx@CQZ6S|Q;Rlg,Kxap"><field name="fraction">BeatFraction.Half</field></shadow></value></shadow></value></block></next></block></statement></block></xml>
